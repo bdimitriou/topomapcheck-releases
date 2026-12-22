@@ -1,0 +1,17 @@
+{
+ "version": "2.2.0",
+ "date": "2026-12-22",
+ "page": "https://github.com/bdimitriou/topomapcheck-releases#readme",
+ "files": {
+  "TOPOmapCheck-Setup.exe": {
+   "size": 60300621,
+   "sha256": "78292c13e85267b628ed316b9b56559fd09f2c835e12ff67c3370cab459ccacf",
+   "url": "https://github.com/bdimitriou/topomapcheck-releases/raw/main/download/TOPOmapCheck-Setup.exe"
+  },
+  "TOPOmapCheck.exe": {
+   "size": 49182155,
+   "sha256": "685f6e10fafc39889e719d5988aa5f6e50e042bab622e7f88b01438450c7165e",
+   "url": "https://github.com/bdimitriou/topomapcheck-releases/raw/main/download/TOPOmapCheck.exe"
+  }
+ }
+}
